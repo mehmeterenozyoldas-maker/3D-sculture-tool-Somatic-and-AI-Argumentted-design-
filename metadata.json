@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Parametric Wave Studio",
+  "description": "AI-powered generative 3D art creator for computational design and 3D printing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

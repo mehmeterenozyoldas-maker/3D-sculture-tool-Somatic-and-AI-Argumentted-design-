@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WaveForge 2035</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --cyan: #00F0FF;
+        --void: #050505;
+        --glass: rgba(10, 10, 10, 0.8);
+      }
+      body {
+        margin: 0;
+        font-family: 'Space Grotesk', sans-serif;
+        background-color: var(--void);
+        color: white;
+        overflow: hidden;
+      }
+      
+      /* Futuristic Scrollbar */
+      ::-webkit-scrollbar {
+        width: 4px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 0px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: var(--cyan);
+      }
+
+      /* Range Slider Reset */
+      input[type=range] {
+        -webkit-appearance: none;
+        width: 100%;
+        background: transparent;
+      }
+      input[type=range]::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        height: 12px;
+        width: 12px;
+        background: #000;
+        border: 1px solid var(--cyan);
+        box-shadow: 0 0 10px var(--cyan);
+        cursor: pointer;
+        margin-top: -5px;
+      }
+      input[type=range]::-webkit-slider-runnable-track {
+        width: 100%;
+        height: 1px;
+        cursor: pointer;
+        background: rgba(255, 255, 255, 0.2);
+      }
+      input[type=range]:focus::-webkit-slider-runnable-track {
+        background: var(--cyan);
+      }
+      
+      /* Utilities */
+      .font-mono { font-family: 'Space Mono', monospace; }
+      .text-glow { text-shadow: 0 0 10px rgba(0, 240, 255, 0.5); }
+      .border-glow { box-shadow: 0 0 15px rgba(0, 240, 255, 0.1); }
+      
+      .no-scrollbar::-webkit-scrollbar { display: none; }
+      .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@react-three/drei": "https://aistudiocdn.com/@react-three/drei@^10.7.7",
+    "three/": "https://aistudiocdn.com/three@^0.181.2/",
+    "three": "https://aistudiocdn.com/three@^0.181.2",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "@react-three/fiber": "https://aistudiocdn.com/@react-three/fiber@^9.4.2",
+    "@mediapipe/tasks-vision": "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@latest/vision_bundle.js",
+    "qrcode.react": "https://aistudiocdn.com/qrcode.react@^4.2.0",
+    "@react-three/xr": "https://aistudiocdn.com/@react-three/xr@^6.6.28",
+    "html5-qrcode": "https://aistudiocdn.com/html5-qrcode@^2.3.8"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
